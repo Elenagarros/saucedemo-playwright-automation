@@ -108,13 +108,12 @@ test.describe('SauceDemo', () => {
       await expect(inventoryPage.logoutSidebarLink).toBeVisible();
       await expect(inventoryPage.resetSidebarLink).toBeVisible();
     });
-
     test('Inventory 14 - Verificar que al hacer click en un producto se abre su detalle', async ({ page }) => {
-      const inventoryPage = new InventoryPage(page);
-      await inventoryPage.itemNames.first().click();
-      await expect(inventoryPage.itemNames).toHaveText('Sauce Labs Backpack');
-    });
-
+    const inventoryPage = new InventoryPage(page);
+    await inventoryPage.itemNames.first().click();
+    await expect(page).toHaveURL(/inventory-item.html/);
+    await expect(page.getByTestId('inventory-item-name')).toHaveText('Sauce Labs Backpack');
+});
     test('Inventory 15 - Verificar que el carrito lleva a la pagina del carrito', async ({ page }) => {
       const inventoryPage = new InventoryPage(page);
       await expect(inventoryPage.cartLink).toBeVisible();
