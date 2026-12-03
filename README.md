@@ -46,6 +46,12 @@ The project includes **17 automated test cases** covering:
 - Sidebar menu interactions
 - Navigation to the shopping cart
 
+### Test Execution Report
+
+All 17 automated tests passed successfully.
+
+![Playwright Test Report](playwright-report.png)
+
 ## Page Object Model
 
 The project uses dedicated page classes to encapsulate locators and page interactions:
