@@ -1,16 +1,18 @@
 # SauceDemo – Playwright Test Automation
 
-Automated end-to-end testing project for the [SauceDemo](https://www.saucedemo.com/) web application using **Playwright** and **TypeScript**.
+[![Playwright Tests](https://github.com/Elenagarros/saucedemo-playwright-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/Elenagarros/saucedemo-playwright-automation/actions/workflows/playwright.yml)
 
-The project follows the **Page Object Model (POM)** design pattern to improve test organization, maintainability, and reusability.
+End-to-end test automation project for the [SauceDemo](https://www.saucedemo.com/) web application using **Playwright** and **TypeScript**.
+
+The project applies the **Page Object Model (POM)** design pattern to organize test code, improve maintainability, and separate test logic from page interactions.
 
 ## Tech Stack
 
-- Playwright
-- TypeScript
-- Node.js
-- Page Object Model (POM)
-- GitHub Actions (CI)
+- **Playwright** – End-to-end test automation
+- **TypeScript** – Programming language
+- **Node.js** – Runtime environment
+- **Page Object Model (POM)** – Test architecture
+- **GitHub Actions** – Continuous Integration (CI)
 
 ## Project Structure
 
@@ -33,7 +35,7 @@ saucedemo-playwright-automation/
 
 ## Test Coverage
 
-The project includes 17 automated test cases covering:
+The project includes **17 automated test cases** covering:
 
 - Homepage loading and title validation
 - Successful login
@@ -46,12 +48,12 @@ The project includes 17 automated test cases covering:
 
 ## Page Object Model
 
-The project uses separate page classes to encapsulate page locators and actions:
+The project uses dedicated page classes to encapsulate locators and page interactions:
 
 - `LoginPage`: login form elements and login action.
-- `InventoryPage`: inventory elements, product actions, sorting, and sidebar locators.
+- `InventoryPage`: inventory elements, product interactions, sorting, and sidebar navigation.
 
-This approach separates test logic from page implementation and makes the tests easier to maintain.
+This structure helps keep test scenarios readable and makes page-specific changes easier to maintain.
 
 ## Installation
 
@@ -68,15 +70,15 @@ Install dependencies:
 npm ci
 ```
 
-Install Playwright browsers:
+Install the Chromium browser:
 
 ```bash
-npx playwright install
+npx playwright install chromium
 ```
 
 ## Running Tests
 
-Run all tests:
+Run the complete test suite:
 
 ```bash
 npm test
@@ -88,7 +90,7 @@ Run tests with the browser visible:
 npm run test:headed
 ```
 
-Open the HTML report:
+Open the HTML test report:
 
 ```bash
 npm run report
@@ -96,12 +98,19 @@ npm run report
 
 ## Continuous Integration
 
-This project uses **GitHub Actions** to automatically execute the Playwright test suite on pushes and pull requests to the `main` and `master` branches.
+GitHub Actions automatically runs the Playwright test suite on pushes and pull requests to the `main` and `master` branches.
 
-The workflow installs dependencies, sets up Playwright browsers, runs the tests, and uploads the HTML report as a workflow artifact.
+The workflow:
+
+1. Checks out the repository.
+2. Sets up Node.js.
+3. Installs project dependencies.
+4. Installs Playwright browsers.
+5. Executes the automated tests.
+6. Uploads the HTML report as a workflow artifact.
 
 ## Author
 
-QA Engineer | Manual Testing | Test Automation with Playwright and TypeScript
+**QA Engineer | Manual Testing | Test Automation with Playwright and TypeScript**
 
 [GitHub Profile](https://github.com/Elenagarros)
